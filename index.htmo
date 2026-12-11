@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawan Home's Jabalpur</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6f9;color:#222}
+header{background:#123b65;color:white;text-align:center;padding:25px 10px}
+header h1{margin:0;font-size:27px}
+.hero{background:#e3edf8;text-align:center;padding:35px 15px}
+.hero h2{color:#123b65;font-size:28px}
+.price{color:#d62828;font-size:30px;font-weight:bold}
+.container{padding:15px;max-width:750px;margin:auto}
+.house{background:white;padding:18px;margin:13px 0;border-radius:12px;box-shadow:0 2px 8px #ddd}
+.house h3{color:#123b65;margin:0 0 8px}
+.price2{font-weight:bold;color:#168044;font-size:20px}
+.contact{text-align:center;background:#123b65;color:white;padding:30px 15px}
+.btn{display:inline-block;background:#19a34a;color:white;padding:14px 25px;border-radius:8px;text-decoration:none;font-weight:bold}
+footer{text-align:center;background:#0b2744;color:white;padding:18px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>PAWAN HOME'S JABALPUR</h1>
+<p>आपका अपना घर, आपके बजट में</p>
+</header>
+
+<div class="hero">
+<h2>किराए के मकान से आजादी</h2>
+<p>अब किराया नहीं, किस्त भरिए!</p>
+<div class="price">₹12.81 लाख से शुरू</div>
+<p>1BHK | 2BHK | 3BHK Independent House</p>
+</div>
+
+<div class="container">
+<h2 style="text-align:center">हमारे मकानों की कीमत</h2>
+
+<div class="house">
+<h3>1BHK Independent House</h3>
+<p>400 Sqft</p>
+<div class="price2">₹12.81 लाख</div>
+</div>
+
+<div class="house">
+<h3>1BHK Independent House</h3>
+<p>500 Sqft</p>
+<div class="price2">₹15.99 लाख</div>
+</div>
+
+<div class="house">
+<h3>1BHK Independent House</h3>
+<p>600 Sqft</p>
+<div class="price2">₹18.91 लाख</div>
+</div>
+
+<div class="house">
+<h3>2BHK Independent House</h3>
+<p>680 Sqft</p>
+<div class="price2">₹21.41 लाख</div>
+</div>
+
+<div class="house">
+<h3>2BHK Independent House</h3>
+<p>800 Sqft</p>
+<div class="price2">₹25.21 लाख</div>
+</div>
+
+<div class="house">
+<h3>2BHK Independent House</h3>
+<p>1000 Sqft</p>
+<div class="price2">₹31.51 लाख</div>
+</div>
+
+<div class="house">
+<h3>3BHK Independent House</h3>
+<p>1200 Sqft</p>
+<div class="price2">₹37.81 लाख</div>
+</div>
+
+<div class="house">
+<h3>3BHK Independent House</h3>
+<p>1500 Sqft</p>
+<div class="price2">₹47.21 लाख</div>
+</div>
+
+<div class="house">
+<h2>हमारी सुविधाएँ</h2>
+<p>✓ 90% तक बैंक फाइनेंस की सुविधा*</p>
+<p>✓ प्रधानमंत्री आवास योजना की सब्सिडी, पात्रता अनुसार</p>
+<p>✓ आसान किस्तों की सुविधा</p>
+<p>✓ Independent House</p>
+</div>
+</div>
+
+<div class="contact">
+<h2>आज ही बुकिंग करें</h2>
+<h3>संपर्क: पवन कुशवाहा</h3>
+<p>मोबाइल: 8982013538</p>
+<a class="btn" href="tel:8982013538">अभी कॉल करें</a>
+<br><br>
+<a class="btn" href="https://wa.me/918982013538">WhatsApp करें</a>
+<p>वार्ड नं 72, ग्रीन सिटी के पास,<br>दीनदयाल बस स्टैंड, जबलपुर 482002</p>
+</div>
+
+<footer>
+PAWAN HOME'S JABALPUR
+<p>आपका सपना, हमारा प्रयास</p>
+</footer>
+
+</body>
+</html>
